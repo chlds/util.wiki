@@ -4,12 +4,12 @@
 A console text editor  
 
 Tips:  
-Change parameters by adding configuration file **CONFIG.TXT** to directory **~/.TY/**.  
+Change parameters by adding configuration file **CONFIG.TXT** to directory **~/.TY/** or with command **TY CONFIG_FILE FILE**.  
 
-e.g.,  
-`eq display, none` Put no header  
-`eq frame, right` Put the frame on the right  
-`eq tab, 2` Put two spaces per tab  
-`eq eol, lf` Put LF (0x0A) in the line break  
+Configure parameters e.g.,  
+`eq display, none` Put no header (operand: default, simple, none)  
+`eq frame, right` Put the frame on the right (operand: default, left, center, right)  
+`eq tab, 2` Put two spaces per tab (range: 2 to 8)  
+`eq eol, lf` Put LF (0x0A) in the line break (operand: crlf, lf)  
 
 ## Thank you for visiting :)
