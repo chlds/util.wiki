@@ -9,6 +9,7 @@ Change parameters by adding configuration file **CONFIG.TXT** to directory **~/.
 Configure parameters e.g.,  
 `eq display, none` Put no header (operand: default, simple, none)  
 `eq frame, right` Put the frame on the right (operand: default, left, center, right)  
+`eq eor, 15000` Put 15000 rows in console screen buffer size (range: 8000 to 16384)  
 `eq tab, 2` Put two spaces per tab (range: 2 to 8)  
 `eq eol, lf` Put LF (0x0A) in the line break (operand: crlf, lf)  
 
