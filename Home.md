@@ -13,4 +13,24 @@ Configure parameters e.g.,
 `eq tab, 2` Put two spaces per tab (range: 2 to 8)  
 `eq eol, lf` Put LF (0x0A) in the line break (operand: crlf, lf)  
 
+## LK.EXE
+Depth-first search
+
+`LK [FLAGS [LETTERS]] <PATH>`
+`LK [FLAGS] <PATH>`
+`LK <PATH>`
+
+Flags:
+  a  Attributes
+  r  Recursion
+  u  Unlimited (Non Sleep())
+  v  Verbose
+
+Letters:
+  Case-sensitive
+
+Examples:
+`lk r .c .` Recursively search for ".c" out of the current directory.
+`lk r .` Recursively list directory contents out of the current directory.
+
 ## Thank you for visiting :)
