@@ -16,21 +16,20 @@ Configure parameters e.g.,
 ## LK.EXE
 Depth-first search
 
-`LK [FLAGS [LETTERS]] <PATH>`
-`LK [FLAGS] <PATH>`
-`LK <PATH>`
+`LK [FLAGS [LETTERS]] <PATH>`  
+`LK [FLAGS] <PATH>`  
+`LK <PATH>`  
 
-Flags:
-  a  Attributes
-  r  Recursion
-  u  Unlimited (Non Sleep())
-  v  Verbose
+Flags:  
+a Attributes  
+r Recursion  
+u Unlimited (Non Sleep()),  
+v Verbose  
 
-Letters:
-  Case-sensitive
+Letters: Case-sensitive  
 
-Examples:
-`lk r .c .` Recursively search for ".c" out of the current directory.
-`lk r .` Recursively list directory contents out of the current directory.
+Examples:  
+`lk r .c .` Recursively search for ".c" out of the current directory.  
+`lk r .` Recursively list directory contents out of the current directory.  
 
 ## Thank you for visiting :)
