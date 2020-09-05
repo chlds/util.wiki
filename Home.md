@@ -23,13 +23,14 @@ Depth-first search
 Flags:  
 a Attributes  
 r Recursion  
-u Unlimited (Non Sleep()),  
+u Unlimited (Non Sleep())  
 v Verbose  
 
 Letters: Case-sensitive  
 
 Examples:  
 `lk r .c .` Recursively search for ".c" out of the current directory.  
+`lk 3 .c .` Recursively search for ".c" out of the current directory to level 3.  
 `lk r .` Recursively list directory contents out of the current directory.  
 
 ## Thank you for visiting :)
