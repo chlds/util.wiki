@@ -22,6 +22,7 @@ Depth-first search
 
 Flags:  
 a Attributes  
+d Directories  
 r Recursion  
 u Unlimited (Non Sleep())  
 v Verbose  
