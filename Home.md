@@ -1,5 +1,10 @@
 # Welcome to the util wiki!
 
+## CALS.EXE
+Calendar  
+
+`CALS [MONTHS]`  
+
 ## TY.EXE
 A console text editor  
 
