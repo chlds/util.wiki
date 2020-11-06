@@ -3,7 +3,17 @@
 ## CALS.EXE
 Calendar  
 
-`CALS [MONTHS]`  
+`CALS [FLAGS] [MONTHS]`  
+
+Flags:  
+v Verbose  
+
+Examples:  
+`cals v 12`  
+`cals v -6`  
+`cals -6`  
+`cals 3`  
+`cals`  
 
 ## TY.EXE
 A console text editor  
