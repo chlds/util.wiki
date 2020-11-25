@@ -6,13 +6,16 @@ Calendar
 `CALS [FLAGS] [MONTHS]`  
 
 Flags:  
+e Entry of events to be stored at file <event.csv> in directory ~/.cals/  
+l <FILE> Load a CSV - comma-separated values - file for events  
+n Load no file for events  
 v Verbose  
 
 Examples:  
+`cals ev Coffee with T Feb. 14, 2021, at 15:00`  
 `cals v 12`  
-`cals v -6`  
 `cals -6`  
-`cals 3`  
+`cals n`  
 `cals`  
 
 ## TY.EXE
