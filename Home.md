@@ -20,6 +20,10 @@ Examples:
 `cals n`  
 `cals`  
 
+Remarks:  
+Ampersands on the command line should be enclosed in double quotation marks.  
+`cals ev Coffee "&" Sandwiches at 12:00`  
+
 ## TY.EXE
 A console text editor  
 
