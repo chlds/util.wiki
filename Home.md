@@ -46,15 +46,16 @@ Depth-first search
 
 Flags:  
 a Attributes  
-d Directories  
+i Ignore case distinctions  
 r Recursion  
 u Unlimited (Non Sleep())  
 v Verbose  
+d Directories  
 
 Letters: Case-sensitive  
 
 Examples:  
-`lk r .c .` Recursively search for ".c" out of the current directory.  
+`lk uir .C .` Recursively search for ".C" out of the current directory without regard to the case sensitive.  
 `lk 3 .c .` Recursively search for ".c" out of the current directory to level 3.  
 `lk r .` Recursively list directory contents out of the current directory.  
 
