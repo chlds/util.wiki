@@ -27,6 +27,35 @@ Ampersands on the command line should be enclosed in double quotation marks.
 ## TY.EXE
 A console text editor  
 
+`Ctrl-A` to go ahead  
+`Ctrl-B` to go backward  
+`Ctrl-D` to delete  
+`Ctrl-E` to go to the edge  
+`Ctrl-F` to go forward  
+`Ctrl-G` to leap forward  
+`Ctrl-H` to delete backward  
+`Ctrl-I` to indent  
+`Ctrl-J` to delete backward  
+`Ctrl-K` to delete forward  
+`Ctrl-L` to leap backward  
+`Ctrl-M` to input a line break  
+`Ctrl-N` to go down  
+`Ctrl-O` to copy contents to the clipboard  
+`Ctrl-P` to paste the clipboard content  
+`Ctrl-Q` to quit  
+`Ctrl-S` to save  
+`Ctrl-T` to go to the top  
+`Ctrl-U` to go up  
+`Ctrl-W` to search  
+`Ctrl-X` to delete ahead  
+`Ctrl-Y` to go to the bottom  
+`Ctrl-Z` to relatively leap to row -n/n  
+`Ctrl-[` to quit  
+`Ctrl-\` to input a middle dot  
+`Ctrl-]` to display the information  
+`Ctrl-^` to redo  
+`Ctrl-_` to undo  
+
 Tips:  
 Change parameters by adding configuration file **CONFIG.TXT** to directory **~/.TY/** or with command **TY CONFIG_FILE FILE**.  
 
