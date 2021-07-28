@@ -9,6 +9,7 @@ Flags:
 e Entry of events to be stored at file <event.csv> in directory ~/.cals/  
 h Help  
 l <FILE> Load a CSV - comma-separated values - file for events  
+m Display in the 12-hour clock  
 n Load no file for events  
 v Verbose  
 
