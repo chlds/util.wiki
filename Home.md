@@ -15,6 +15,7 @@ v Verbose
 
 Examples:  
 `cals ev Conference second Tue. of every month, Sep. 2021, at 14:00`  
+`cals ev 20-minute workout Sep. 1, at 5:50, every day`  
 `cals ev Coffee with T Feb. 14, 2021, at 15:00`  
 `cals e A Happy New Year Jan. 1, every year`  
 `cals v 12`  
