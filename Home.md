@@ -1,7 +1,7 @@
 # Welcome to the util wiki!
 
 ## CALS.EXE
-Calendar  
+Your personal calendar  
 
 `CALS [FLAGS] [MONTHS]`  
 
