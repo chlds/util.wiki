@@ -6,6 +6,7 @@ Your personal calendar
 `CALS [FLAGS] [MONTHS]`  
 
 Flags:  
+c Colour the events  
 e Entry of events to be stored at file <event.csv> in directory ~/.cals/  
 h Help  
 l <FILE> Load a CSV - comma-separated values - file for events  
@@ -16,7 +17,7 @@ v Verbose
 Examples:  
 `cals ev Conference second Tue. of every month, Sep. 2021, at 14:00`  
 `cals ev 20-minute workout Sep. 1, at 5:50, every day`  
-`cals ev Tea with Ms Marple Feb. 14, 2021, at 15:30`  
+`cals ev Afternoon tea party Feb. 14, 2021, at 15:30`  
 `cals e A Happy New Year Jan. 1, every year`  
 `cals v 12`  
 `cals -6`  
