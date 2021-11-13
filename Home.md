@@ -1,5 +1,10 @@
 # Welcome to the util wiki!
 
+## CRE.EXE
+Create a file.  
+
+`CRE <FILE>`  
+
 ## CALS.EXE
 Your personal calendar  
 
