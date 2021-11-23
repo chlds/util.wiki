@@ -5,6 +5,11 @@ Create a file.
 
 `CRE <FILE>`  
 
+## LIT.EXE
+Display part of the content in UTF-8.  
+
+`LIT <FILE> [OFFSET]`  
+
 ## CALS.EXE
 Your personal calendar  
 
