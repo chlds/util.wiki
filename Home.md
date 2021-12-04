@@ -5,6 +5,11 @@ Create a file.
 
 `CRE <FILE>`  
 
+## APPD.EXE
+Append content of files to a new file.  
+
+`APPD <NEW_FILE> <OLD_FILE> ..`  
+
 ## LIT.EXE
 Display part of the content in UTF-8.  
 
