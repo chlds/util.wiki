@@ -8,7 +8,12 @@ Create a file.
 ## APPD.EXE
 Append content of files to a new file.  
 
-`APPD <NEW_FILE> <OLD_FILE> ..`  
+`APPD <NEW_FILE> <OLD_FILE> [..]`  
+
+## JD.EXE
+Jot down.  
+
+`JD <FILE> ..`  
 
 ## LIT.EXE
 Display part of the content in UTF-8.  
