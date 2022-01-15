@@ -16,7 +16,7 @@ Jot down.
 `JD [FLAG] <FILE> ..`  
 
 Flag:  
-- No record of date and time  
+\- No record of date and time  
 
 Examples:  
 `JD - ./cba.txt Hi there!`  
