@@ -13,7 +13,14 @@ Append content of files to a new file.
 ## JD.EXE
 Jot down.  
 
-`JD <FILE> ..`  
+`JD [FLAG] <FILE> ..`  
+
+Flag:  
+- No record of date and time  
+
+Examples:  
+`JD - ./cba.txt Hi there!`  
+`JD abc.txt Hi there!`  
 
 ## LIT.EXE
 Display part of the content in UTF-8.  
