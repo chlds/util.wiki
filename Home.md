@@ -25,7 +25,14 @@ Examples:
 ## LIT.EXE
 Display part of the content in UTF-8.  
 
-`LIT <FILE> [OFFSET]`  
+`LIT <FILE> [OFFSET [..]]`  
+
+Examples:  
+`LIT cba.txt` Read from offset 0  
+`LIT cba.txt 1k` Read from offset 1000  
+`LIT cba.txt 1K` Read from offset 1024  
+`LIT cba.txt 1K 1K` Read from offset 2048  
+`LIT cba.txt 1K 1K 1K` Read from offset 3072  
 
 ## CALS.EXE
 Your personal calendar  
