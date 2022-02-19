@@ -62,6 +62,19 @@ Remarks:
 Ampersands on the command line should be enclosed in double quotation marks.  
 `cals ev Coffee "&" Sandwiches at 12:00`  
 
+## PIN.EXE
+Pin it to your clipboard  
+
+Syntax:  
+`pin ..`  
+
+Example:  
+`pin Hi there!`  
+
+Remarks:  
+Ampersands on the command line should be enclosed in double quotation marks.  
+`pin Coffee "&" Sandwiches`  
+
 ## TY.EXE
 A console text editor  
 
