@@ -75,6 +75,9 @@ Remarks:
 Ampersands on the command line should be enclosed in double quotation marks.  
 `pin Coffee "&" Sandwiches`  
 
+## UNPIN.EXE
+Unpin it to your clipboard  
+
 ## TY.EXE
 A console text editor  
 
