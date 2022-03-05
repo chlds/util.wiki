@@ -75,6 +75,18 @@ Remarks:
 Ampersands on the command line should be enclosed in double quotation marks.  
 `pin Coffee "&" Sandwiches`  
 
+## DEPIN.EXE
+Output clipboard text.  
+
+Syntax:  
+`depin a <FILE>`  
+`depin o <NEW_FILE>`  
+`depin`  
+
+Flags:  
+a Append clipboard text to the content of the FILE.  
+o Store clipboard text on the NEW_FILE.  
+
 ## UNPIN.EXE
 Unpin it to your clipboard  
 
