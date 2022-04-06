@@ -94,10 +94,10 @@ Unpin it to your clipboard
 Schedule.  
 
 Syntax:  
-sched <APP> <TIME>  
+`sched <APP> <TIME>`  
 
 Example:  
-`sched notepad.exe at 15:00`  
+`sched notepad.exe 15:00`  
 
 Remarks:  
 Pressing any key cancels the schedule.  
