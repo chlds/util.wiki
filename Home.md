@@ -90,6 +90,19 @@ o Store clipboard text on the NEW_FILE.
 ## UNPIN.EXE
 Unpin it to your clipboard  
 
+## SCHED.EXE
+Schedule.  
+
+Syntax:  
+sched <APP> <TIME>  
+
+Example:  
+`sched notepad.exe at 15:00`  
+
+Remarks:  
+Pressing any key cancels the schedule.  
+Enclose the entire path in double quotation marks if the path contains spaces.  
+
 ## TY.EXE
 A console text editor  
 
