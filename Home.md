@@ -1,5 +1,10 @@
 # Welcome to the util wiki!
 
+## CUTE.EXE
+Check whether a file is a text file encoded in UTF-8 format.  
+
+`CUTE <FILE>`  
+
 ## CRE.EXE
 Create a file.  
 
