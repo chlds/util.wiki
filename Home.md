@@ -150,6 +150,9 @@ Configure parameters e.g.,
 `eq tab, 2` Put two spaces per tab (range: 2 to 8)  
 `eq eol, lf` Put LF (0x0A) in the line break (operand: crlf, lf)  
 
+Remarks:  
+Currently not supported on virtual terminals  
+
 ## LK.EXE
 Depth-first search
 
